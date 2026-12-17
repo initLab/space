@@ -134,6 +134,7 @@ views:
     turn_on: Включи
     turn_on_cooling: Охлаждане
     turn_on_heating: Отопление
+    turn_on_low_heating: Слабо отопление
     offline: В момента няма връзка с устройството
   door:
     locked: Заключено
